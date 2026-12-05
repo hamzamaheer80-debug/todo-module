@@ -1,7 +1,7 @@
 {
   "info": {
     "name": "Todo API",
-    "description": "Complete collection for the Todo REST API (Node.js, Express.js, MongoDB, JWT).\n\n1. Import this collection and the environment file, then select the environment.\n2. Set baseUrl (local: http://localhost:5000/api/v1, or your live URL + /api/v1).\n3. Run Auth > Signup, Verify Account, Login. Tokens, codes and ids are saved automatically by test scripts.\n4. Todo and User folders use {{accessToken}}; Admin folder uses {{adminAccessToken}} from Admin Login.",
+    "description": "Complete collection for the Todo REST API (Node.js, Express.js, MongoDB, JWT).\n\n1. Import this collection and the environment file, then select the environment.\n2. Set baseUrl (local: http://localhost:5000/api/v1, or your live URL https://todo-module-production.up.railway.app/api/v1).\n3. Run Auth > Signup, Verify Account, Login. Tokens, codes and ids are saved automatically by test scripts.\n4. Todo and User folders use {{accessToken}}; Admin folder uses {{adminAccessToken}} from Admin Login.",
     "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
   },
   "item": [
