@@ -1,0 +1,11 @@
+node_modules
+npm-debug.log
+.env
+.git
+.gitignore
+coverage
+tests
+postman
+*.md
+Dockerfile
+docker-compose.yml
